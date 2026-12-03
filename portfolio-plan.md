@@ -2,6 +2,8 @@
 
 IS117 section 007, Plan step for the portfolio project. Built on my [career research](https://mnguyenht.github.io/is117-career-research/): its target, employers and evidence carry straight over. Updated 17 Nov 2026.
 
+**Built:** both versions, their checks and my choice are on [Portfolio Build](./portfolio-build.md).
+
 ## Goal
 
 **Reader:** a forward deployed engineering hiring manager or team lead, reading my résumé and following its link to this site. Based on the FDE employers in my research: [Ramp (F3)](https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce) and [LangChain (F5)](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522), the early-career posting, with [Decagon (F4)](https://jobs.ashbyhq.com/decagon/230ad153-85be-4f7b-a368-5bad59e513e2) and [OpenAI (F6)](https://jobs.ashbyhq.com/openai/967f94aa-1706-4dba-ac89-bfbc2c38b688) as the higher bar. Ramp also hires through the internships I can apply to now (E1).

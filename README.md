@@ -244,6 +244,8 @@ Proposed dates; the course's deadlines override them.
 
 **Portfolio plan:** the next step, two page approaches, stories and checks, is in [Portfolio Plan](./portfolio-plan.md).
 
+**Portfolio build:** both versions live, their check results and my provisional choice are in [Portfolio Build](./portfolio-build.md).
+
 **If it's too big:** benchmark one skill on three tasks instead of the whole set. **Timing note:** the summer 2027 internships above were posted between March and October 2026 and are open now. Applying is a separate decision and not part of this research.
 
 ## My unresolved question
