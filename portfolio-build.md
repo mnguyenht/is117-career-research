@@ -91,9 +91,9 @@ Not run yet. Results go here and in [#3](https://github.com/mnguyenht/portfolio/
 
 ## Known limits
 
-- Placeholder text and links remain, and the résumé PDF and screenshots aren't added yet ([#2](https://github.com/mnguyenht/portfolio/issues/2)).
-- The client case study is planned work and the group project is in progress. Both are labelled that way on the site.
-- No accessibility scan or keyboard pass has been run yet.
+- Placeholder text and links remain, and three projects still need a screenshot ([#2](https://github.com/mnguyenht/portfolio/issues/2)). The résumé PDF, the client screenshot and the bld-package and LinkUp clips are in ([#4](https://github.com/mnguyenht/portfolio/issues/4)).
+- The CorporateConnections site is live and finished; only its case study is planned, so neither layout links to that page until it's written ([#9](https://github.com/mnguyenht/is117-career-research/issues/9)). The group project is in progress and labelled that way.
+- A Lighthouse scan of layout A found two accessibility failures, both fixed ([#4](https://github.com/mnguyenht/portfolio/issues/4)). No keyboard pass has been run yet.
 
 ## AI use and what I checked
 
