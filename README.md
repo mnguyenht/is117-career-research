@@ -256,7 +256,7 @@ Does freelance client work like my networking-group site count as the customer-f
 
 Classmates review this research by [opening an issue](https://github.com/mnguyenht/is117-career-research/issues/new?template=peer-review.md): one observation, why it matters and a suggested next step. I answer each issue in its thread with a decision (implement, investigate, defer or decline) and the reason. An accepted change lands in a commit that names the issue number; the issue then links that commit and says how the change was checked, and the reviewer re-checks it before it closes. Unfinished work stays open with a next step.
 
-**Status, 3 Dec 2026:** the three research reviews (#1 to #3) and my plan review request (#5) are closed. Open: three Build reviews (#7 to #9) ([see issues](https://github.com/mnguyenht/is117-career-research/issues)).
+**Status, 6 Dec 2026:** the three research reviews (#1 to #3), my plan review request (#5) and the résumé review (#7, fixed and retried in #10) are closed. Open: Build reviews #8 and #9 and the classmate walkthrough #10 ([see issues](https://github.com/mnguyenht/is117-career-research/issues)).
 
 ## Method, AI use and limits
 
